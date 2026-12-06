@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Role Based</title>
+    </head>
+    <body>
+        <h1>Login page</h1>
+    
+        <form id="login-form" onsubmit="handleLogin(event)">
+           <label for="eamil">Email</label>
+           <input type="email" name="email" id="eamil"/>
+
+           <br><br>
+
+           <label for="password">Password</label>
+           <input type="password" name="password" id="password"/>
+
+           <br><br>
+
+           <button type="submit">Login</button>
+        </form>
+
+        <br>
+        <input type="text" placeholder="Search" aria-label="Search field"/>
+
+        <p id="message"></p>
+
+        <script>
+            function handleLogin(event){
+            event.preventDefault();
+            document.getElementById('message').textContent='Login successful!';
+            }
+        </script>
+    </body>
+</html>
